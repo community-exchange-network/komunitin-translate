@@ -1,0 +1,16 @@
+openai_key.txt
+*.pem
+*.key
+.env*
+.dev.vars*
+.wrangler/
+node_modules/
+dist/
+.upstream/
+*.log
+.local/
+public/komunitin/
+public/ces/
+playwright-report/
+test-results/
+public/preview-source.zip

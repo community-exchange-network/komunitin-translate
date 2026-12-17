@@ -1,0 +1,1967 @@
+{
+  "openSystemForExchangeCommunities": [
+    "Login",
+    "LoginMail",
+    "ConfirmEmail",
+    "ForgotPassword"
+  ],
+  "findYourLocalGroup": [
+    "Login"
+  ],
+  "alreadyRegisteredToALocalGroup": [
+    "Login"
+  ],
+  "logIn": [
+    "Login",
+    "LoginMail"
+  ],
+  "documentation": [
+    "Login",
+    "LoginMail",
+    "ConfirmEmail",
+    "ForgotPassword"
+  ],
+  "contribute": [
+    "Login",
+    "LoginMail",
+    "ConfirmEmail",
+    "ForgotPassword"
+  ],
+  "newGroup": [
+    "Login",
+    "LoginMail",
+    "ConfirmEmail",
+    "ForgotPassword",
+    "CreateGroup"
+  ],
+  "privacyPolicy": [
+    "Login",
+    "LoginMail",
+    "ConfirmEmail",
+    "ForgotPassword"
+  ],
+  "terms": [
+    "Login",
+    "LoginMail",
+    "ConfirmEmail",
+    "ForgotPassword"
+  ],
+  "cookies": [
+    "Login",
+    "LoginMail",
+    "ConfirmEmail",
+    "ForgotPassword"
+  ],
+  "email": [
+    "LoginMail",
+    "ForgotPassword",
+    "EditProfile",
+    "SignupGroup",
+    "CreateGroup",
+    "Group",
+    "SignupMember",
+    "Member",
+    "EditGroup",
+    "AdminEditProfile"
+  ],
+  "password": [
+    "LoginMail"
+  ],
+  "forgotPassword": [
+    "LoginMail"
+  ],
+  "back": [
+    "LoginMail",
+    "ConfirmEmail",
+    "ForgotPassword",
+    "Settings",
+    "ConfirmMemberDeletion",
+    "Notifications",
+    "EditProfile",
+    "SetPassword",
+    "SignupGroup",
+    "CreateGroup",
+    "Signup",
+    "SignupMember",
+    "MemberList",
+    "Member",
+    "MemberOffers",
+    "MemberNeeds",
+    "MemberTransfers",
+    "CreateTransactionSendSingle",
+    "CreateTransactionSendQR",
+    "CreateTransactionSendMultiple",
+    "CreateTransactionReceiveSingle",
+    "CreateTransactionReceiveQR",
+    "CreateTransactionReceiveNFC",
+    "CreateTransactionReceiveMultiple",
+    "CreateTransactionTransferSingle",
+    "CreateTransactionTransferQR",
+    "CreateTransactionTransferNFC",
+    "CreateTransactionTransferMultiple",
+    "CreateOffer",
+    "Offer",
+    "PreviewOffer",
+    "EditOffer",
+    "CreateNeed",
+    "Need",
+    "PreviewNeed",
+    "EditNeed",
+    "Transaction",
+    "Stats",
+    "EditGroup",
+    "EditGroupSettings",
+    "AdminEditProfile",
+    "AdminEditSettings",
+    "TopupSettings",
+    "NotFound",
+    "CreateTopup",
+    "TopupDetails"
+  ],
+  "confirmEmail": [
+    "ConfirmEmail"
+  ],
+  "resetPassword": [
+    "ForgotPassword"
+  ],
+  "resetPasswordText": [
+    "ForgotPassword"
+  ],
+  "sendResetLink": [
+    "ForgotPassword",
+    "SetPassword"
+  ],
+  "balance": [
+    "Home",
+    "Settings",
+    "Notifications",
+    "EditProfile",
+    "GroupList",
+    "OfferList",
+    "NeedList",
+    "MemberList",
+    "Member",
+    "TransactionList",
+    "CreateTransactionSendSingle",
+    "CreateTransactionSendQR",
+    "CreateTransactionSendMultiple",
+    "CreateTransactionReceiveSingle",
+    "CreateTransactionReceiveQR",
+    "CreateTransactionReceiveNFC",
+    "CreateTransactionReceiveMultiple",
+    "CreateTransactionTransferSingle",
+    "CreateTransactionTransferQR",
+    "CreateTransactionTransferNFC",
+    "CreateTransactionTransferMultiple",
+    "CreateOffer",
+    "EditOffer",
+    "CreateNeed",
+    "EditNeed",
+    "Transaction",
+    "EditGroupSettings",
+    "AdminEditProfile",
+    "AdminEditSettings",
+    "CreateTopup",
+    "TopupDetails"
+  ],
+  "home": [
+    "Home",
+    "Notifications",
+    "Unsubscribe",
+    "GroupList",
+    "ServerStats",
+    "Group",
+    "OfferList",
+    "NeedList",
+    "TransactionList",
+    "ManageAccounts",
+    "AdminTransactionList"
+  ],
+  "offer": [
+    "Home",
+    "OfferList",
+    "MemberOffers",
+    "Offer",
+    "PreviewOffer"
+  ],
+  "price": [
+    "Home",
+    "OfferList",
+    "MemberOffers",
+    "CreateOffer",
+    "Offer",
+    "PreviewOffer",
+    "EditOffer",
+    "SignupMember"
+  ],
+  "need": [
+    "Home",
+    "NeedList",
+    "MemberNeeds",
+    "Need"
+  ],
+  "reply": [
+    "Home",
+    "NeedList",
+    "MemberNeeds"
+  ],
+  "post": [
+    "Home"
+  ],
+  "transactions": [
+    "Home",
+    "Notifications",
+    "Unsubscribe",
+    "GroupList",
+    "ServerStats",
+    "Group",
+    "OfferList",
+    "NeedList",
+    "Member",
+    "MemberOffers",
+    "MemberNeeds",
+    "MemberTransfers",
+    "TransactionList",
+    "ManageAccounts",
+    "AdminTransactionList"
+  ],
+  "group": [
+    "Home",
+    "Notifications",
+    "Unsubscribe",
+    "GroupList",
+    "ServerStats",
+    "Group",
+    "OfferList",
+    "NeedList",
+    "TransactionList",
+    "EditGroup",
+    "ManageAccounts",
+    "AdminTransactionList"
+  ],
+  "menu": [
+    "Home",
+    "Unsubscribe",
+    "GroupList",
+    "ServerStats",
+    "Group",
+    "OfferList",
+    "NeedList",
+    "TransactionList",
+    "ManageAccounts",
+    "AdminTransactionList"
+  ],
+  "profile": [
+    "Home",
+    "Settings",
+    "ConfirmMemberDeletion",
+    "Notifications",
+    "Unsubscribe",
+    "EditProfile",
+    "SetPassword",
+    "GroupList",
+    "ServerStats",
+    "SignupGroup",
+    "CreateGroup",
+    "Group",
+    "Signup",
+    "SignupMember",
+    "OfferList",
+    "NeedList",
+    "MemberList",
+    "Member",
+    "MemberOffers",
+    "MemberNeeds",
+    "MemberTransfers",
+    "TransactionList",
+    "CreateTransactionSendSingle",
+    "CreateTransactionSendQR",
+    "CreateTransactionSendMultiple",
+    "CreateTransactionReceiveSingle",
+    "CreateTransactionReceiveQR",
+    "CreateTransactionReceiveNFC",
+    "CreateTransactionReceiveMultiple",
+    "CreateTransactionTransferSingle",
+    "CreateTransactionTransferQR",
+    "CreateTransactionTransferNFC",
+    "CreateTransactionTransferMultiple",
+    "CreateOffer",
+    "Offer",
+    "PreviewOffer",
+    "EditOffer",
+    "CreateNeed",
+    "Need",
+    "PreviewNeed",
+    "EditNeed",
+    "Transaction",
+    "Stats",
+    "EditGroup",
+    "EditGroupSettings",
+    "ManageAccounts",
+    "AdminEditProfile",
+    "AdminEditSettings",
+    "AdminTransactionList",
+    "TopupSettings",
+    "CreateTopup",
+    "TopupDetails"
+  ],
+  "editOffer": [
+    "Home",
+    "OfferList",
+    "MemberOffers",
+    "Offer",
+    "PreviewOffer",
+    "EditOffer"
+  ],
+  "delete": [
+    "Home",
+    "OfferList",
+    "NeedList",
+    "MemberOffers",
+    "MemberNeeds",
+    "Offer",
+    "PreviewOffer",
+    "Need",
+    "PreviewNeed",
+    "EditGroupSettings"
+  ],
+  "editNeed": [
+    "Home",
+    "NeedList",
+    "MemberNeeds",
+    "Need",
+    "PreviewNeed",
+    "EditNeed"
+  ],
+  "settings": [
+    "Settings",
+    "Unsubscribe",
+    "Member",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "app": [
+    "Settings",
+    "AdminEditSettings"
+  ],
+  "language": [
+    "Settings",
+    "AdminEditSettings",
+    "ForgotPassword"
+  ],
+  "transferDirections": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "allowPayments": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "allowPaymentRequests": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "allowExternalPayments": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "allowExternalPaymentRequests": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "transferMethods": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "allowSimplePayments": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "allowSimplePaymentRequests": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "allowQrPayments": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "allowQrPaymentRequests": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "allowTagPayments": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "allowTagPaymentRequests": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "allowMultiplePayments": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "allowMultiplePaymentRequests": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "paymentRequests": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "acceptPaymentsAutomatically": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "enableAcceptPaymentsAfter2w": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "acceptExternalPaymentsAutomatically": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "limits": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "creditLimit": [
+    "Settings",
+    "Member",
+    "AdminEditSettings"
+  ],
+  "creditLimitHint": [
+    "Settings",
+    "AdminEditSettings"
+  ],
+  "update": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "maximumBalance": [
+    "Settings",
+    "Member",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "maximumBalanceHint": [
+    "Settings",
+    "AdminEditSettings"
+  ],
+  "privacy": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "hideBalance": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "nfcTags": [
+    "Settings",
+    "AdminEditSettings"
+  ],
+  "nfcTagsText": [
+    "Settings",
+    "AdminEditSettings"
+  ],
+  "noTags": [
+    "Settings",
+    "AdminEditSettings"
+  ],
+  "addTag": [
+    "Settings",
+    "AdminEditSettings"
+  ],
+  "notifications": [
+    "Settings",
+    "Notifications",
+    "AdminEditSettings"
+  ],
+  "notificationsSettingsText": [
+    "Settings",
+    "AdminEditSettings"
+  ],
+  "enableNotificationsText": [
+    "Settings",
+    "AdminEditSettings",
+    "Home"
+  ],
+  "enableNotifications": [
+    "Settings",
+    "AdminEditSettings",
+    "Home"
+  ],
+  "myAccountEmails": [
+    "Settings",
+    "AdminEditSettings"
+  ],
+  "myAccountNotificationsHint": [
+    "Settings",
+    "AdminEditSettings"
+  ],
+  "groupEmails": [
+    "Settings",
+    "AdminEditSettings"
+  ],
+  "groupNotificationsHint": [
+    "Settings",
+    "AdminEditSettings"
+  ],
+  "emails": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "emailsSettingsText": [
+    "Settings",
+    "AdminEditSettings"
+  ],
+  "myAccountEmailsHint": [
+    "Settings",
+    "AdminEditSettings"
+  ],
+  "groupEmailsHint": [
+    "Settings",
+    "AdminEditSettings"
+  ],
+  "weekly": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "monthly": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "never": [
+    "Settings",
+    "EditGroupSettings",
+    "AdminEditSettings"
+  ],
+  "accountStatus": [
+    "Settings",
+    "AdminEditSettings"
+  ],
+  "activeAccountText": [
+    "Settings",
+    "AdminEditSettings"
+  ],
+  "active": [
+    "Settings",
+    "ManageAccounts",
+    "AdminEditSettings"
+  ],
+  "disableAccount": [
+    "Settings",
+    "AdminEditSettings"
+  ],
+  "suspendAccount": [
+    "Settings",
+    "AdminEditSettings"
+  ],
+  "deleteAccount": [
+    "Settings",
+    "ConfirmMemberDeletion",
+    "AdminEditSettings"
+  ],
+  "deleteAccountText": [
+    "Settings",
+    "AdminEditSettings"
+  ],
+  "noChanges": [
+    "Settings",
+    "EditProfile",
+    "EditGroup",
+    "EditGroupSettings",
+    "AdminEditProfile",
+    "AdminEditSettings",
+    "TopupSettings"
+  ],
+  "deleteAccountConfirmation": [
+    "ConfirmMemberDeletion",
+    "Settings"
+  ],
+  "today": [
+    "Notifications"
+  ],
+  "yesterday": [
+    "Notifications"
+  ],
+  "thisWeek": [
+    "Notifications"
+  ],
+  "unsubscribeError": [
+    "Unsubscribe"
+  ],
+  "editProfile": [
+    "EditProfile",
+    "Member",
+    "AdminEditProfile"
+  ],
+  "enterProfileData": [
+    "EditProfile",
+    "SignupMember",
+    "AdminEditProfile"
+  ],
+  "editProfileHelpText": [
+    "EditProfile",
+    "SignupMember",
+    "AdminEditProfile"
+  ],
+  "name": [
+    "EditProfile",
+    "SignupGroup",
+    "SignupMember",
+    "ManageAccounts",
+    "AdminEditProfile"
+  ],
+  "nameHint": [
+    "EditProfile",
+    "SignupGroup",
+    "SignupMember",
+    "AdminEditProfile"
+  ],
+  "bio": [
+    "EditProfile",
+    "SignupMember",
+    "AdminEditProfile"
+  ],
+  "bioHint": [
+    "EditProfile",
+    "SignupMember",
+    "AdminEditProfile"
+  ],
+  "emailHint": [
+    "EditProfile",
+    "SignupMember",
+    "AdminEditProfile"
+  ],
+  "changeEmail": [
+    "EditProfile",
+    "AdminEditProfile"
+  ],
+  "changePassword": [
+    "EditProfile",
+    "AdminEditProfile"
+  ],
+  "location": [
+    "EditProfile",
+    "SignupMember",
+    "AdminEditProfile"
+  ],
+  "lnglat": [
+    "EditProfile",
+    "SignupMember",
+    "EditGroup",
+    "AdminEditProfile"
+  ],
+  "address": [
+    "EditProfile",
+    "SignupMember",
+    "AdminEditProfile"
+  ],
+  "postalCode": [
+    "EditProfile",
+    "SignupMember",
+    "AdminEditProfile"
+  ],
+  "city": [
+    "EditProfile",
+    "CreateGroup",
+    "SignupMember",
+    "EditGroup",
+    "AdminEditProfile"
+  ],
+  "region": [
+    "EditProfile",
+    "CreateGroup",
+    "SignupMember",
+    "EditGroup",
+    "AdminEditProfile"
+  ],
+  "country": [
+    "EditProfile",
+    "CreateGroup",
+    "SignupMember",
+    "EditGroup",
+    "AdminEditProfile"
+  ],
+  "contact": [
+    "EditProfile",
+    "SignupMember",
+    "Offer",
+    "PreviewOffer",
+    "Need",
+    "PreviewNeed",
+    "AdminEditProfile"
+  ],
+  "phone": [
+    "EditProfile",
+    "CreateGroup",
+    "Group",
+    "SignupMember",
+    "Member",
+    "EditGroup",
+    "AdminEditProfile"
+  ],
+  "website": [
+    "EditProfile",
+    "CreateGroup",
+    "SignupMember",
+    "EditGroup",
+    "AdminEditProfile"
+  ],
+  "setPassword": [
+    "SetPassword"
+  ],
+  "setPasswordText": [
+    "SetPassword"
+  ],
+  "passwordResetError": [
+    "SetPassword"
+  ],
+  "groupsNearYou": [
+    "GroupList"
+  ],
+  "explore": [
+    "GroupList"
+  ],
+  "serverStats": [
+    "ServerStats"
+  ],
+  "nCommunities": [
+    "ServerStats",
+    "EditGroupSettings"
+  ],
+  "nCommunitiesText": [
+    "ServerStats"
+  ],
+  "monthlyActiveAccounts": [
+    "ServerStats"
+  ],
+  "monthlyActiveAccountsText": [
+    "ServerStats"
+  ],
+  "yearlyActiveAccounts": [
+    "ServerStats"
+  ],
+  "yearlyActiveAccountsText": [
+    "ServerStats"
+  ],
+  "monthlyTransactions": [
+    "ServerStats"
+  ],
+  "monthlyTransactionsText": [
+    "ServerStats"
+  ],
+  "yearlyTransactions": [
+    "ServerStats"
+  ],
+  "yearlyTransactionsText": [
+    "ServerStats"
+  ],
+  "createGroup": [
+    "SignupGroup",
+    "CreateGroup"
+  ],
+  "createGroupBanner": [
+    "SignupGroup"
+  ],
+  "dismiss": [
+    "SignupGroup",
+    "Home"
+  ],
+  "learnMore": [
+    "SignupGroup"
+  ],
+  "signupCredentialsHeader": [
+    "SignupGroup"
+  ],
+  "signupCredentialsText": [
+    "SignupGroup"
+  ],
+  "emailChangeHint": [
+    "SignupGroup"
+  ],
+  "newPassword": [
+    "SignupGroup"
+  ],
+  "newPasswordHint": [
+    "SignupGroup"
+  ],
+  "submit": [
+    "SignupGroup",
+    "SignupMember"
+  ],
+  "newGroupText": [
+    "CreateGroup"
+  ],
+  "groupName": [
+    "CreateGroup",
+    "EditGroup"
+  ],
+  "groupCode": [
+    "CreateGroup",
+    "EditGroup"
+  ],
+  "groupCodeHint": [
+    "CreateGroup",
+    "EditGroup"
+  ],
+  "description": [
+    "CreateGroup",
+    "CreateTransactionSendSingle",
+    "CreateTransactionSendMultiple",
+    "CreateTransactionReceiveSingle",
+    "CreateTransactionReceiveQR",
+    "CreateTransactionReceiveNFC",
+    "CreateTransactionReceiveMultiple",
+    "CreateTransactionTransferSingle",
+    "CreateTransactionTransferQR",
+    "CreateTransactionTransferNFC",
+    "CreateTransactionTransferMultiple",
+    "CreateOffer",
+    "EditOffer",
+    "CreateNeed",
+    "EditNeed",
+    "EditGroup",
+    "SignupMember"
+  ],
+  "descriptionHint": [
+    "CreateGroup",
+    "EditGroup"
+  ],
+  "currency": [
+    "CreateGroup",
+    "EditGroup",
+    "EditGroupSettings"
+  ],
+  "editCurrencyText": [
+    "CreateGroup",
+    "EditGroup"
+  ],
+  "currencyName": [
+    "CreateGroup",
+    "EditGroup"
+  ],
+  "currencyNamePlural": [
+    "CreateGroup",
+    "EditGroup"
+  ],
+  "currencySymbol": [
+    "CreateGroup",
+    "EditGroup"
+  ],
+  "decimals": [
+    "CreateGroup",
+    "EditGroup"
+  ],
+  "requestNewGroup": [
+    "CreateGroup"
+  ],
+  "members": [
+    "Group",
+    "MemberList"
+  ],
+  "statistics": [
+    "Group",
+    "Stats"
+  ],
+  "readMore": [
+    "Group",
+    "Member"
+  ],
+  "signup": [
+    "Signup",
+    "SignupMember"
+  ],
+  "membershipTerms": [
+    "Signup"
+  ],
+  "membershipTermsText": [
+    "Signup"
+  ],
+  "acceptTerms": [
+    "Signup"
+  ],
+  "saveProfile": [
+    "SignupMember"
+  ],
+  "offers": [
+    "OfferList",
+    "Member",
+    "MemberOffers",
+    "MemberNeeds",
+    "MemberTransfers",
+    "EditGroupSettings"
+  ],
+  "createOffer": [
+    "OfferList",
+    "MemberOffers",
+    "CreateOffer",
+    "Home"
+  ],
+  "needs": [
+    "NeedList",
+    "Member",
+    "MemberOffers",
+    "MemberNeeds",
+    "MemberTransfers",
+    "EditGroupSettings"
+  ],
+  "createNeed": [
+    "NeedList",
+    "MemberNeeds",
+    "CreateNeed",
+    "Home"
+  ],
+  "account": [
+    "MemberList",
+    "MemberTransfers",
+    "TransactionList",
+    "ManageAccounts"
+  ],
+  "yourProfile": [
+    "Member"
+  ],
+  "yourOffers": [
+    "MemberOffers"
+  ],
+  "yourNeeds": [
+    "MemberNeeds"
+  ],
+  "yourTransactions": [
+    "MemberTransfers"
+  ],
+  "amount": [
+    "MemberTransfers",
+    "TransactionList",
+    "AdminTransactionList"
+  ],
+  "pending": [
+    "MemberTransfers",
+    "TransactionList",
+    "Transaction",
+    "AdminTransactionList",
+    "Settings"
+  ],
+  "rejected": [
+    "MemberTransfers",
+    "TransactionList",
+    "AdminTransactionList",
+    "Transaction"
+  ],
+  "createTransaction": [
+    "MemberTransfers",
+    "TransactionList",
+    "CreateTransactionTransferSingle",
+    "CreateTransactionTransferQR",
+    "CreateTransactionTransferNFC",
+    "CreateTransactionTransferMultiple",
+    "AdminTransactionList"
+  ],
+  "showFilters": [
+    "TransactionList",
+    "AdminTransactionList"
+  ],
+  "downloadCSV": [
+    "TransactionList",
+    "ManageAccounts",
+    "AdminTransactionList"
+  ],
+  "sendPayment": [
+    "CreateTransactionSendSingle",
+    "CreateTransactionSendQR",
+    "CreateTransactionSendMultiple"
+  ],
+  "enterData": [
+    "CreateTransactionSendSingle",
+    "CreateTransactionSendQR",
+    "CreateTransactionSendMultiple",
+    "CreateTransactionReceiveSingle",
+    "CreateTransactionReceiveQR",
+    "CreateTransactionReceiveNFC",
+    "CreateTransactionReceiveMultiple",
+    "CreateTransactionTransferSingle",
+    "CreateTransactionTransferQR",
+    "CreateTransactionTransferNFC",
+    "CreateTransactionTransferMultiple"
+  ],
+  "qrCode": [
+    "CreateTransactionSendSingle",
+    "CreateTransactionSendQR",
+    "CreateTransactionSendMultiple",
+    "CreateTransactionReceiveSingle",
+    "CreateTransactionReceiveQR",
+    "CreateTransactionReceiveNFC",
+    "CreateTransactionReceiveMultiple",
+    "CreateTransactionTransferSingle",
+    "CreateTransactionTransferQR",
+    "CreateTransactionTransferNFC",
+    "CreateTransactionTransferMultiple"
+  ],
+  "multiple": [
+    "CreateTransactionSendSingle",
+    "CreateTransactionSendQR",
+    "CreateTransactionSendMultiple",
+    "CreateTransactionReceiveSingle",
+    "CreateTransactionReceiveQR",
+    "CreateTransactionReceiveNFC",
+    "CreateTransactionReceiveMultiple",
+    "CreateTransactionTransferSingle",
+    "CreateTransactionTransferQR",
+    "CreateTransactionTransferNFC",
+    "CreateTransactionTransferMultiple"
+  ],
+  "enterTransactionData": [
+    "CreateTransactionSendSingle",
+    "CreateTransactionReceiveSingle",
+    "CreateTransactionReceiveQR",
+    "CreateTransactionReceiveNFC",
+    "CreateTransactionTransferSingle",
+    "CreateTransactionTransferQR",
+    "CreateTransactionTransferNFC"
+  ],
+  "sendPaymentText": [
+    "CreateTransactionSendSingle"
+  ],
+  "selectPayee": [
+    "CreateTransactionSendSingle",
+    "CreateTransactionTransferSingle",
+    "CreateTransactionTransferQR",
+    "CreateTransactionTransferNFC"
+  ],
+  "transactionPayeeHint": [
+    "CreateTransactionSendSingle",
+    "CreateTransactionTransferSingle",
+    "CreateTransactionTransferQR",
+    "CreateTransactionTransferNFC"
+  ],
+  "transactionDescriptionHint": [
+    "CreateTransactionSendSingle",
+    "CreateTransactionReceiveSingle",
+    "CreateTransactionReceiveQR",
+    "CreateTransactionReceiveNFC",
+    "CreateTransactionTransferSingle",
+    "CreateTransactionTransferQR",
+    "CreateTransactionTransferNFC"
+  ],
+  "amountIn": [
+    "CreateTransactionSendSingle",
+    "CreateTransactionSendMultiple",
+    "CreateTransactionReceiveSingle",
+    "CreateTransactionReceiveQR",
+    "CreateTransactionReceiveNFC",
+    "CreateTransactionReceiveMultiple",
+    "CreateTransactionTransferSingle",
+    "CreateTransactionTransferQR",
+    "CreateTransactionTransferNFC",
+    "CreateTransactionTransferMultiple"
+  ],
+  "transactionAmountHint": [
+    "CreateTransactionSendSingle",
+    "CreateTransactionReceiveSingle",
+    "CreateTransactionReceiveQR",
+    "CreateTransactionReceiveNFC",
+    "CreateTransactionTransferSingle",
+    "CreateTransactionTransferQR",
+    "CreateTransactionTransferNFC"
+  ],
+  "scanQRCode": [
+    "CreateTransactionSendQR"
+  ],
+  "enterMultipleTransactions": [
+    "CreateTransactionSendMultiple",
+    "CreateTransactionReceiveMultiple",
+    "CreateTransactionTransferMultiple"
+  ],
+  "enterMultipleTransactionsText": [
+    "CreateTransactionSendMultiple",
+    "CreateTransactionReceiveMultiple",
+    "CreateTransactionTransferMultiple"
+  ],
+  "copyDescription": [
+    "CreateTransactionSendMultiple",
+    "CreateTransactionReceiveMultiple",
+    "CreateTransactionTransferMultiple"
+  ],
+  "importFile": [
+    "CreateTransactionSendMultiple",
+    "CreateTransactionReceiveMultiple",
+    "CreateTransactionTransferMultiple"
+  ],
+  "payee": [
+    "CreateTransactionSendMultiple",
+    "CreateTransactionTransferMultiple",
+    "Transaction",
+    "AdminTransactionList"
+  ],
+  "sendPayments": [
+    "CreateTransactionSendMultiple"
+  ],
+  "receivePayment": [
+    "CreateTransactionReceiveSingle",
+    "CreateTransactionReceiveQR",
+    "CreateTransactionReceiveNFC",
+    "CreateTransactionReceiveMultiple"
+  ],
+  "nfcTag": [
+    "CreateTransactionReceiveSingle",
+    "CreateTransactionReceiveQR",
+    "CreateTransactionReceiveNFC",
+    "CreateTransactionReceiveMultiple",
+    "CreateTransactionTransferSingle",
+    "CreateTransactionTransferQR",
+    "CreateTransactionTransferNFC",
+    "CreateTransactionTransferMultiple"
+  ],
+  "receivePaymentText": [
+    "CreateTransactionReceiveSingle"
+  ],
+  "selectPayer": [
+    "CreateTransactionReceiveSingle",
+    "CreateTransactionTransferSingle"
+  ],
+  "transactionPayerHint": [
+    "CreateTransactionReceiveSingle",
+    "CreateTransactionTransferSingle"
+  ],
+  "enterTransactionDataQR": [
+    "CreateTransactionReceiveQR",
+    "CreateTransactionTransferQR"
+  ],
+  "showQRCode": [
+    "CreateTransactionReceiveQR",
+    "CreateTransactionTransferQR"
+  ],
+  "enterTransactionDataNfc": [
+    "CreateTransactionReceiveNFC",
+    "CreateTransactionTransferNFC"
+  ],
+  "scanNfc": [
+    "CreateTransactionReceiveNFC",
+    "CreateTransactionTransferNFC"
+  ],
+  "payer": [
+    "CreateTransactionReceiveMultiple",
+    "CreateTransactionTransferMultiple",
+    "Transaction",
+    "AdminTransactionList"
+  ],
+  "receivePayments": [
+    "CreateTransactionReceiveMultiple"
+  ],
+  "createTransactionText": [
+    "CreateTransactionTransferSingle"
+  ],
+  "submitTransaction": [
+    "CreateTransactionTransferSingle"
+  ],
+  "submitTransactions": [
+    "CreateTransactionTransferMultiple"
+  ],
+  "enterOfferData": [
+    "CreateOffer",
+    "EditOffer"
+  ],
+  "offerFormHelpText": [
+    "CreateOffer",
+    "EditOffer",
+    "SignupMember"
+  ],
+  "uploadImages": [
+    "CreateOffer",
+    "EditOffer",
+    "CreateNeed",
+    "EditNeed",
+    "SignupMember"
+  ],
+  "uploadOfferImagesHint": [
+    "CreateOffer",
+    "EditOffer",
+    "SignupMember"
+  ],
+  "category": [
+    "CreateOffer",
+    "EditOffer",
+    "CreateNeed",
+    "EditNeed",
+    "EditGroupSettings",
+    "SignupMember"
+  ],
+  "offerCategoryHint": [
+    "CreateOffer",
+    "EditOffer",
+    "SignupMember"
+  ],
+  "title": [
+    "CreateOffer",
+    "EditOffer",
+    "SignupMember"
+  ],
+  "offerTitleHint": [
+    "CreateOffer",
+    "EditOffer",
+    "SignupMember"
+  ],
+  "offerDescriptionHint": [
+    "CreateOffer",
+    "EditOffer",
+    "SignupMember"
+  ],
+  "offerPriceHint": [
+    "CreateOffer",
+    "EditOffer",
+    "SignupMember"
+  ],
+  "expirationDate": [
+    "CreateOffer",
+    "EditOffer",
+    "CreateNeed",
+    "EditNeed",
+    "SignupMember"
+  ],
+  "offerExpirationDateHint": [
+    "CreateOffer",
+    "EditOffer",
+    "SignupMember"
+  ],
+  "preview": [
+    "CreateOffer",
+    "CreateNeed"
+  ],
+  "updatedAt": [
+    "Offer",
+    "PreviewOffer",
+    "Need",
+    "PreviewNeed"
+  ],
+  "expiresAt": [
+    "Offer",
+    "PreviewOffer",
+    "Need",
+    "PreviewNeed"
+  ],
+  "share": [
+    "Offer",
+    "PreviewOffer",
+    "Need",
+    "PreviewNeed"
+  ],
+  "publishOffer": [
+    "PreviewOffer"
+  ],
+  "previewOffer": [
+    "PreviewOffer"
+  ],
+  "published": [
+    "EditOffer",
+    "EditNeed"
+  ],
+  "offerPublishedHint": [
+    "EditOffer"
+  ],
+  "save": [
+    "EditOffer",
+    "EditNeed",
+    "EditGroupSettings"
+  ],
+  "enterNeedData": [
+    "CreateNeed",
+    "EditNeed"
+  ],
+  "needFormHelpText": [
+    "CreateNeed",
+    "EditNeed"
+  ],
+  "uploadNeedImagesHint": [
+    "CreateNeed",
+    "EditNeed"
+  ],
+  "needDescriptionHint": [
+    "CreateNeed",
+    "EditNeed"
+  ],
+  "needCategoryHint": [
+    "CreateNeed",
+    "EditNeed"
+  ],
+  "needExpirationDateHint": [
+    "CreateNeed",
+    "EditNeed"
+  ],
+  "previewNeed": [
+    "PreviewNeed"
+  ],
+  "publishNeed": [
+    "PreviewNeed"
+  ],
+  "needPublishedHint": [
+    "EditNeed"
+  ],
+  "transaction": [
+    "Transaction"
+  ],
+  "pleaseReviewTransfer": [
+    "Transaction"
+  ],
+  "reject": [
+    "Transaction"
+  ],
+  "accept": [
+    "Transaction"
+  ],
+  "backToTransfers": [
+    "Transaction"
+  ],
+  "dailyVolume": [
+    "Stats"
+  ],
+  "dailyVolumeText": [
+    "Stats"
+  ],
+  "monthlyVolume": [
+    "Stats"
+  ],
+  "monthlyVolumeText": [
+    "Stats"
+  ],
+  "yearlyVolume": [
+    "Stats"
+  ],
+  "yearlyVolumeText": [
+    "Stats"
+  ],
+  "allTimeVolume": [
+    "Stats"
+  ],
+  "allTimeVolumeText": [
+    "Stats"
+  ],
+  "volumeChart": [
+    "Stats"
+  ],
+  "volumeChartText": [
+    "Stats"
+  ],
+  "period": [
+    "Stats"
+  ],
+  "12months": [
+    "Stats"
+  ],
+  "interval": [
+    "Stats"
+  ],
+  "month": [
+    "Stats"
+  ],
+  "activeAccountsChart": [
+    "Stats"
+  ],
+  "activeAccountsChartText": [
+    "Stats"
+  ],
+  "editGroup": [
+    "EditGroup"
+  ],
+  "editGroupText": [
+    "EditGroup"
+  ],
+  "groupSettings": [
+    "EditGroupSettings"
+  ],
+  "signupSettings": [
+    "EditGroupSettings"
+  ],
+  "signupSettingsText": [
+    "EditGroupSettings"
+  ],
+  "termsOfUse": [
+    "EditGroupSettings"
+  ],
+  "enableTermsOfUseHint": [
+    "EditGroupSettings"
+  ],
+  "offersAndNeeds": [
+    "EditGroupSettings"
+  ],
+  "minOffers": [
+    "EditGroupSettings"
+  ],
+  "minOffersHint": [
+    "EditGroupSettings"
+  ],
+  "minNeeds": [
+    "EditGroupSettings"
+  ],
+  "minNeedsHint": [
+    "EditGroupSettings"
+  ],
+  "accountStart": [
+    "EditGroupSettings"
+  ],
+  "initialCredit": [
+    "EditGroupSettings"
+  ],
+  "initialCreditHint": [
+    "EditGroupSettings"
+  ],
+  "initialMaximumBalanceHint": [
+    "EditGroupSettings"
+  ],
+  "marketplace": [
+    "EditGroupSettings"
+  ],
+  "marketplaceText": [
+    "EditGroupSettings"
+  ],
+  "categories": [
+    "EditGroupSettings"
+  ],
+  "categoriesText": [
+    "EditGroupSettings"
+  ],
+  "addCategory": [
+    "EditGroupSettings"
+  ],
+  "enableGroupEmail": [
+    "EditGroupSettings"
+  ],
+  "enableGroupEmailHint": [
+    "EditGroupSettings"
+  ],
+  "defaultGroupEmailFrequency": [
+    "EditGroupSettings"
+  ],
+  "defaultGroupEmailFrequencyHint": [
+    "EditGroupSettings"
+  ],
+  "accountDefaults": [
+    "EditGroupSettings"
+  ],
+  "accountDefaultsText": [
+    "EditGroupSettings"
+  ],
+  "allowPaymentsHint": [
+    "EditGroupSettings"
+  ],
+  "allowPaymentRequestsHint": [
+    "EditGroupSettings"
+  ],
+  "allowExternalPaymentsHint": [
+    "EditGroupSettings"
+  ],
+  "allowExternalPaymentRequestsHint": [
+    "EditGroupSettings"
+  ],
+  "allowSimplePaymentsHint": [
+    "EditGroupSettings"
+  ],
+  "allowSimplePaymentRequestsHint": [
+    "EditGroupSettings"
+  ],
+  "allowQrPaymentsHint": [
+    "EditGroupSettings"
+  ],
+  "allowQrPaymentRequestsHint": [
+    "EditGroupSettings"
+  ],
+  "allowTagPaymentsHint": [
+    "EditGroupSettings"
+  ],
+  "allowTagPaymentRequestsHint": [
+    "EditGroupSettings"
+  ],
+  "allowMultiplePaymentsHint": [
+    "EditGroupSettings"
+  ],
+  "allowMultiplePaymentRequestsHint": [
+    "EditGroupSettings"
+  ],
+  "acceptPaymentsHint": [
+    "EditGroupSettings"
+  ],
+  "enableAcceptPaymentsAfter2wHint": [
+    "EditGroupSettings"
+  ],
+  "acceptExternalPaymentsAutomaticallyHint": [
+    "EditGroupSettings"
+  ],
+  "enableOnPaymentCreditLimit": [
+    "EditGroupSettings"
+  ],
+  "enableOnPaymentCreditLimitHint": [
+    "EditGroupSettings"
+  ],
+  "hideBalanceHint": [
+    "EditGroupSettings"
+  ],
+  "externalPayments": [
+    "EditGroupSettings"
+  ],
+  "externalPaymentsText": [
+    "EditGroupSettings"
+  ],
+  "enableExternalPayments": [
+    "EditGroupSettings"
+  ],
+  "enableExternalPaymentsHint": [
+    "EditGroupSettings"
+  ],
+  "enableExternalPaymentRequests": [
+    "EditGroupSettings"
+  ],
+  "enableExternalPaymentRequestsHint": [
+    "EditGroupSettings"
+  ],
+  "enableCreditCommonsPayments": [
+    "EditGroupSettings"
+  ],
+  "enableCreditCommonsPaymentsHint": [
+    "EditGroupSettings"
+  ],
+  "allowAnonymousMemberList": [
+    "EditGroupSettings"
+  ],
+  "allowAnonymousMemberListHint": [
+    "EditGroupSettings"
+  ],
+  "currencyValue": [
+    "EditGroupSettings"
+  ],
+  "currencyValueHint": [
+    "EditGroupSettings"
+  ],
+  "externalTraderCreditLimit": [
+    "EditGroupSettings"
+  ],
+  "externalTraderCreditLimitHint": [
+    "EditGroupSettings"
+  ],
+  "externalTraderMaximumBalance": [
+    "EditGroupSettings"
+  ],
+  "externalTraderMaximumBalanceHint": [
+    "EditGroupSettings"
+  ],
+  "trustlines": [
+    "EditGroupSettings"
+  ],
+  "trustlinesText": [
+    "EditGroupSettings"
+  ],
+  "limit": [
+    "EditGroupSettings"
+  ],
+  "refresh": [
+    "EditGroupSettings"
+  ],
+  "addTrustline": [
+    "EditGroupSettings"
+  ],
+  "topupSettings": [
+    "EditGroupSettings",
+    "TopupSettings"
+  ],
+  "topupSettingsText": [
+    "EditGroupSettings",
+    "TopupSettings"
+  ],
+  "groupStatus": [
+    "EditGroupSettings"
+  ],
+  "groupStatusText": [
+    "EditGroupSettings"
+  ],
+  "groupStatusActiveText": [
+    "EditGroupSettings"
+  ],
+  "disableGroup": [
+    "EditGroupSettings"
+  ],
+  "manageMembers": [
+    "ManageAccounts"
+  ],
+  "manageMembersText": [
+    "ManageAccounts"
+  ],
+  "memberRequests": [
+    "ManageAccounts"
+  ],
+  "accounts": [
+    "ManageAccounts"
+  ],
+  "state": [
+    "ManageAccounts"
+  ],
+  "search": [
+    "ManageAccounts"
+  ],
+  "topupSourceAccount": [
+    "TopupSettings"
+  ],
+  "topupEnable": [
+    "TopupSettings"
+  ],
+  "topupEnableHint": [
+    "TopupSettings"
+  ],
+  "topupDefaultAllowTopup": [
+    "TopupSettings"
+  ],
+  "topupDefaultAllowTopupHint": [
+    "TopupSettings"
+  ],
+  "topupDepositCurrency": [
+    "TopupSettings"
+  ],
+  "topupPaymentProvider": [
+    "TopupSettings"
+  ],
+  "topupRate": [
+    "TopupSettings"
+  ],
+  "topupRateHint": [
+    "TopupSettings"
+  ],
+  "topupMinAmount": [
+    "TopupSettings"
+  ],
+  "topupMinAmountHint": [
+    "TopupSettings"
+  ],
+  "topupMaxAmount": [
+    "TopupSettings"
+  ],
+  "topupMaxAmountHint": [
+    "TopupSettings"
+  ],
+  "topupMollieApiKey": [
+    "TopupSettings"
+  ],
+  "topupMollieApiKeyHint": [
+    "TopupSettings"
+  ],
+  "sorryNothingHere": [
+    "NotFound"
+  ],
+  "topupTitle": [
+    "CreateTopup"
+  ],
+  "topupFormHeader": [
+    "CreateTopup"
+  ],
+  "topupFormText": [
+    "CreateTopup"
+  ],
+  "topupAmountToDeposit": [
+    "CreateTopup"
+  ],
+  "topupAmountToDepositHint": [
+    "CreateTopup"
+  ],
+  "topupAmountToReceive": [
+    "CreateTopup"
+  ],
+  "topupAmountToReceiveHint": [
+    "CreateTopup"
+  ],
+  "topupNext": [
+    "CreateTopup"
+  ],
+  "topupDetails": [
+    "TopupDetails"
+  ],
+  "topupDepositAmount": [
+    "TopupDetails",
+    "CreateTopup"
+  ],
+  "receive": [
+    "TopupDetails",
+    "MemberTransfers",
+    "TransactionList",
+    "AdminTransactionList",
+    "CreateTopup"
+  ],
+  "topupStatusTransferCompleted": [
+    "TopupDetails"
+  ],
+  "topupShowPaymentDetails": [
+    "TopupDetails"
+  ],
+  "topupGoToTransfer": [
+    "TopupDetails"
+  ],
+  "send": [
+    "MemberTransfers",
+    "TransactionList",
+    "AdminTransactionList"
+  ],
+  "move": [
+    "MemberTransfers",
+    "TransactionList",
+    "AdminTransactionList"
+  ],
+  "topup": [
+    "MemberTransfers",
+    "TransactionList",
+    "AdminTransactionList"
+  ],
+  "cantBeUndone": [
+    "Offer",
+    "Need",
+    "Settings"
+  ],
+  "cancel": [
+    "Offer",
+    "Need",
+    "Settings"
+  ],
+  "deleteOffer": [
+    "Offer"
+  ],
+  "deleteNeed": [
+    "Need"
+  ],
+  "filters": [
+    "TransactionList",
+    "AdminTransactionList"
+  ],
+  "dateRange": [
+    "TransactionList",
+    "AdminTransactionList"
+  ],
+  "startDate": [
+    "TransactionList",
+    "AdminTransactionList"
+  ],
+  "endDate": [
+    "TransactionList",
+    "AdminTransactionList"
+  ],
+  "hideFilters": [
+    "TransactionList",
+    "AdminTransactionList"
+  ],
+  "close": [
+    "TransactionList",
+    "AdminTransactionList"
+  ],
+  "topupDisclaimerHeader": [
+    "CreateTopup"
+  ],
+  "topupAcceptDisclaimer": [
+    "CreateTopup"
+  ],
+  "topupDisclaimerText": [
+    "CreateTopup"
+  ],
+  "topupCheckoutHeader": [
+    "CreateTopup"
+  ],
+  "topupCheckoutText": [
+    "CreateTopup"
+  ],
+  "topupStatusNew": [
+    "CreateTopup"
+  ],
+  "checkout": [
+    "CreateTopup"
+  ],
+  "new": [
+    "Transaction"
+  ],
+  "accepted": [
+    "Transaction"
+  ],
+  "submitted": [
+    "Transaction"
+  ],
+  "committed": [
+    "Transaction"
+  ],
+  "failed": [
+    "Transaction"
+  ],
+  "deleted": [
+    "Transaction"
+  ],
+  "pendingAccountText": [
+    "Settings"
+  ],
+  "disabledAccountText": [
+    "Settings"
+  ],
+  "disabled": [
+    "Settings"
+  ],
+  "suspendedAccountText": [
+    "Settings"
+  ],
+  "suspended": [
+    "Settings"
+  ],
+  "moveBalanceTo": [
+    "Settings"
+  ],
+  "moveBalanceToHint": [
+    "Settings"
+  ],
+  "signupOffer": [
+    "SignupMember"
+  ],
+  "signupComplete": [
+    "SignupMember"
+  ],
+  "signupCompleteText": [
+    "SignupMember"
+  ],
+  "signupCompleteText2": [
+    "SignupMember"
+  ],
+  "goToMyAccount": [
+    "SignupMember"
+  ],
+  "signupInitializationError": [
+    "SignupMember"
+  ],
+  "retryNow": [
+    "SignupMember",
+    "EditGroupSettings"
+  ],
+  "errorSavingChanges": [
+    "EditGroupSettings"
+  ],
+  "retryIn": [
+    "EditGroupSettings"
+  ],
+  "savingChanges": [
+    "EditGroupSettings"
+  ],
+  "changesSaved": [
+    "EditGroupSettings"
+  ],
+  "24hours": [
+    "Stats"
+  ],
+  "hour": [
+    "Stats"
+  ],
+  "7days": [
+    "Stats"
+  ],
+  "30days": [
+    "Stats"
+  ],
+  "day": [
+    "Stats"
+  ],
+  "thisQuarter": [
+    "Stats"
+  ],
+  "lastQuarter": [
+    "Stats"
+  ],
+  "thisYear": [
+    "Stats"
+  ],
+  "lastYear": [
+    "Stats"
+  ],
+  "last5years": [
+    "Stats"
+  ],
+  "week": [
+    "Stats"
+  ],
+  "allTime": [
+    "Stats"
+  ],
+  "year": [
+    "Stats"
+  ],
+  "topupPaymentId": [
+    "TopupDetails"
+  ],
+  "topupPaymentStatus": [
+    "TopupDetails"
+  ],
+  "topupStatusPending": [
+    "TopupDetails"
+  ],
+  "topupStatusPaymentFailed": [
+    "TopupDetails"
+  ],
+  "topupStatusPaymentCompleted": [
+    "TopupDetails"
+  ],
+  "topupStatusTransferFailed": [
+    "TopupDetails"
+  ],
+  "topupStatusCanceled": [
+    "TopupDetails"
+  ],
+  "topupStatusCanceling": [
+    "TopupDetails"
+  ],
+  "editCategory": [
+    "EditGroupSettings"
+  ],
+  "categoryName": [
+    "EditGroupSettings"
+  ],
+  "categoryIcon": [
+    "EditGroupSettings"
+  ],
+  "searchIcon": [
+    "EditGroupSettings"
+  ],
+  "resetLinkSent": [
+    "ForgotPassword"
+  ],
+  "resetLinkSentText": [
+    "ForgotPassword"
+  ],
+  "importFileText": [
+    "CreateTransactionSendMultiple"
+  ],
+  "selectFile": [
+    "CreateTransactionSendMultiple"
+  ],
+  "selectFileHint": [
+    "CreateTransactionSendMultiple"
+  ],
+  "deniedNotificationsText": [
+    "Home"
+  ],
+  "notificationsPermissionHelp": [
+    "Home"
+  ],
+  "incompatibleNotificationsText": [
+    "Home"
+  ]
+}

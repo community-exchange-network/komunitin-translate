@@ -1,0 +1,181 @@
+import { test, expect, type Page } from '@playwright/test'
+
+const app = (p: Page) => p.frameLocator('iframe')
+const text = (p: Page) => p.locator('textarea')
+const search = (p: Page) => p.getByPlaceholder('Search strings or keys')
+const choose = async (p: Page, needle: string) => {
+  await search(p).fill(needle)
+  await search(p).press('Enter')
+}
+test('real preview, navigation, persistence and click-to-edit', async ({ page: p }) => {
+  await p.goto('/')
+  const title = app(p).locator('.q-toolbar__title')
+  await expect(title).toHaveText('Ofertas')
+  await text(p).fill('Nuevas ofertas')
+  await expect(title).toHaveText('Nuevas ofertas')
+  await expect(title).toHaveClass(/kt-mark/)
+  await p.getByTitle('Next screen (Alt + →)').click()
+  await expect(p.locator('.select-screen')).toContainText('Member')
+  await p.reload()
+  await expect(text(p)).toHaveValue('Nuevas ofertas')
+  await expect(title).toHaveText('Nuevas ofertas')
+  await p.getByTitle('Pick a string from the preview', { exact: false }).click()
+  await app(p).locator('.balance-label').click()
+  await expect(text(p)).toHaveAttribute('aria-label', 'Translation for balance')
+  await text(p).fill('Saldo')
+  await expect(app(p).locator('.balance-label')).toHaveText('Saldo')
+  await expect(p.locator('.issue')).toContainText('Balance')
+  await text(p).press('Control+Enter')
+  await expect(text(p)).toHaveAttribute('aria-label', 'Translation for send')
+  await p.getByRole('button', { name: 'Filter', exact: true }).click()
+  await p.locator('.filter-options').getByText('Reviewed').click()
+  await expect(text(p)).toHaveValue('Saldo')
+})
+test('new blank language, filters, admin and CES overrides', async ({ page: p }) => {
+  await p.goto('/')
+  await p.locator('.target-lang').click()
+  await p.locator('.language').getByText('German').click()
+  await expect(p.locator('.progress strong')).toHaveText('0')
+  await text(p).fill('Angebote')
+  await expect(app(p).locator('.q-toolbar__title')).toHaveText('Angebote')
+  await p.locator('.file').click()
+  await p.locator('.files').getByText('CES · Index').click()
+  await expect(p.locator('iframe')).toHaveAttribute('src', /ces/)
+  await choose(p, 'ces.transactions')
+  await text(p).fill('Handel')
+  await expect(app(p).locator('.kt-mark').first()).toHaveText('Handel')
+  await p.locator('.file').click()
+  await p.locator('.files').getByText('Admin', { exact: true }).click()
+  await choose(p, 'admin.manageMembers')
+  await text(p).fill('Mitglieder verwalten')
+  await expect(app(p).locator('.q-toolbar__title')).toHaveText('Mitglieder verwalten')
+  await p.reload()
+  await expect(text(p)).toHaveValue('Mitglieder verwalten')
+})
+test('syntax checks, flag, glossary and GitHub sign-in', async ({ page: p }) => {
+  await p.goto('/')
+  await choose(p, 'index.checkThisNeed')
+  await text(p).fill('Consulta')
+  await expect(p.locator('.issue')).toContainText('placeholders')
+  await p.locator('.params button').click()
+  await expect(text(p)).toHaveValue(/\{member\}/)
+  await p.getByTitle('Flag for review', { exact: false }).click()
+  await p.locator('.glossary').click()
+  await p.getByText('CES overrides').click()
+  await expect(p.locator('dialog')).toContainText('Community Standing')
+  await p.keyboard.press('Escape')
+  await p.getByText('AI suggestions').click()
+  await expect(p.getByText('Continue with GitHub')).toHaveAttribute('href', '/api/login')
+  await p.keyboard.press('Escape')
+  await p.locator('.caption').click()
+  await expect(p.locator('a.ref').first()).toHaveAttribute('href', /github.com.*#L/)
+})
+test('phone layout and menus', async ({ page: p }) => {
+  await p.setViewportSize({ width: 390, height: 844 })
+  await p.goto('/')
+  await p.locator('.mobile-switch').click()
+  await expect(app(p).locator('.q-toolbar__title')).toHaveText('Ofertas')
+  await p.locator('.select-screen').click()
+  await p.getByText('Community Menu').click()
+  await expect(app(p).locator('.q-drawer .kt-mark').first()).toHaveText('Ofertas')
+  await expect(p.locator('body')).toHaveJSProperty('scrollWidth', 390)
+})
+test('CES transfer actions, confirmation dialogs and conditional stats are editable', async ({
+  page: p,
+}) => {
+  await p.goto('/')
+  const marker = app(p).locator('.kt-mark').first()
+  await choose(p, 'ces.send')
+  await text(p).fill('He recibido')
+  await expect(marker).toHaveText('He recibido')
+  await choose(p, 'index.deleteOffer')
+  await expect(app(p).locator('.q-dialog .kt-mark').first()).toBeVisible()
+  await choose(p, 'index.last5years')
+  await text(p).fill('Últimos cinco años')
+  await expect(marker).toHaveText('Últimos cinco años')
+  await choose(p, 'index.ErrorCamNotAllowed')
+  await expect(app(p).locator('.q-notification .kt-mark').first()).toBeVisible()
+})
+test('suggestions, bulk drafts, publication review and concurrent edits', async ({ page: p }) => {
+  const catalog = await import('../src/source.json', { with: { type: 'json' } })
+  const values: Record<string, string> = { ...catalog.default, 'index.offers': 'Ofertas', 'ces.send': '' }
+  const published: Array<Record<string, { base: string; value: string }>> = []
+  const pr = { number: 31, url: 'https://example.test/31' }
+  const state = { values, pr, head: 'a', branch: 'translate/es/a' }
+  const batches: string[][] = []
+  await p.route('**/api/**', async (route) => {
+    const req = route.request()
+    const path = new URL(req.url()).pathname
+    const input = req.postDataJSON()
+    const ok = (json: any) => route.fulfill({ json })
+    if (path === '/api/session') return ok({ user: { id: 123, login: 'alice' } })
+    if (path === '/api/catalog') return ok({ state })
+    if (path === '/api/ai') {
+      if (input.options) return ok({ translations: ['Propuestas', 'Ofertas', 'Anuncios'] })
+      batches.push(input.keys)
+      return ok({ translations: ['He recibido'] })
+    }
+    if (path === '/api/publish') {
+      published.push(input.patch)
+      if (published.length === 1) {
+        values['index.offers'] = 'Ofrecimientos'
+        return ok({ state, conflicts: ['index.offers'] })
+      }
+      for (const [id, p] of Object.entries(input.patch)) values[id] = (p as { value: string }).value
+      return ok({ state })
+    }
+    return route.abort()
+  })
+  await p.goto('/')
+  await expect(p.locator('.avatar')).toHaveText('AL')
+  await p.locator('.suggest').click()
+  await expect(p.locator('.suggestions button')).toHaveCount(3)
+  await p.locator('.suggestions button').first().click()
+  await expect(text(p)).toHaveValue('Propuestas')
+  await p.locator('.ai-btn').click()
+  await p.getByText('Generate drafts').click()
+  await expect(p.getByText(/1 draft added/)).toBeVisible()
+  expect(batches).toEqual([['ces.send']])
+  await p.locator('header .github').click()
+  await expect(p.locator('.change')).toHaveCount(2)
+  await p.locator('dialog').getByText('Update PR').click()
+  await expect(p.getByText('Conflicting translations')).toBeVisible()
+  await p.getByText('Keep mine').click()
+  await p.getByText('Review changes').click()
+  await p.locator('dialog').getByText('Update PR').click()
+  await expect(p.getByText('View PR #31')).toHaveAttribute('href', pr.url)
+  expect(published[1]['index.offers']).toEqual({ base: 'Ofrecimientos', value: 'Propuestas' })
+  expect(published[1]['ces.send']).toEqual({ base: '', value: 'He recibido' })
+  await p.keyboard.press('Escape')
+  await p.locator('header .github').click()
+  await expect(p.getByText(/No unpublished changes/)).toBeVisible()
+})
+
+test('two tabs keep separate cursors and preserve drafts on reload and export', async ({
+  page: p,
+  context,
+}) => {
+  await p.goto('/')
+  const other = await context.newPage()
+  await other.goto('/')
+  await choose(other, 'index.home')
+  await text(p).fill('Nuevas ofertas')
+  await expect(other.getByRole('status')).toHaveCount(0)
+  await text(other).fill('Página principal')
+  await expect(p.locator('.compact').first()).toContainText('Página principal')
+  await expect(text(p)).toHaveValue('Nuevas ofertas')
+  await other.reload()
+  await expect(text(other)).toHaveValue('Página principal')
+  await choose(other, 'index.offers')
+  await expect(text(other)).toHaveValue('Nuevas ofertas')
+  await other.getByTitle('More actions').click()
+  const download = other.waitForEvent('download')
+  await other.getByText('Export JSON files').click()
+  const { unzipSync, strFromU8 } = await import('fflate')
+  const { readFileSync } = await import('node:fs')
+  const zip = unzipSync(readFileSync(await (await download).path()))
+  expect(JSON.parse(strFromU8(zip['es/index.json']))).toMatchObject({
+    home: 'Página principal',
+    offers: 'Nuevas ofertas',
+  })
+})
